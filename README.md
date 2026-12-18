@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Rede neural animada — building intelligent systems"/>
+<img src="./assets/header.svg" width="100%" alt="LLM pipeline animado: prompt → tokens → self-attention → próximo token"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&width=640&lines=%3E+Building+intelligent+systems;%3E+LLMs+%C2%B7+AI+Agents+%C2%B7+Automation;%3E+always+building+and+shipping_" alt="Typing SVG"/>
 

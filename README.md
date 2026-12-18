@@ -1,84 +1,102 @@
 <div align="center">
 
-<img src="./neural-banner.svg" width="100%" alt="RYAN.DEV — banner animado de rede neural"/>
+<img src="./assets/header.svg" width="100%" alt="Ryan Kennedy — AI · Machine Learning · Intelligent Systems"/>
 
-<img
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1200&color=00E5FF&background=00000000&center=true&vCenter=true&width=640&height=44&lines=COMPUTER+SCIENCE+STUDENT;EXPLORING+AI+%7C+NODEJS+%7C+;BUILDING+INTELLIGENT+SYSTEMS"
-  alt="Computer Science Student • Exploring AI, NODEJS• Building intelligent systems"
-/>
-
-<br/>
-
-<a href="https://linkedin.com/in/ryankennedyo">
-  <img src="https://img.shields.io/badge/LinkedIn-0d1626?style=for-the-badge&logo=linkedin&logoColor=4DA8FF" alt="LinkedIn" height="28"/>
-</a>
 <a href="https://github.com/ryankennedydev">
-  <img src="https://img.shields.io/badge/GitHub-0d1626?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" height="28"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&width=640&lines=%3E+Building+intelligent+systems;%3E+LLMs+%C2%B7+AI+Agents+%C2%B7+Automation;%3E+Training+myself+one+epoch+at+a+time;%3E+always+building+and+shipping_" alt="Typing SVG"/>
+</a>
+
+<br/>
+
+<a href="https://linkedin.com/in/ryankennedyo"><img src="https://img.shields.io/badge/LinkedIn-0A0F1E?style=for-the-badge&logo=linkedin&logoColor=22D3EE"/></a>
+<a href="https://github.com/ryankennedydev"><img src="https://img.shields.io/badge/GitHub-0A0F1E?style=for-the-badge&logo=github&logoColor=A855F7"/></a>
+<img src="https://komarev.com/ghpvc/?username=ryankennedydev&style=for-the-badge&color=0A0F1E&label=PROFILE+VIEWS" alt="views"/>
+
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/terminal.svg" width="85%" alt="ryan@neural-net terminal"/>
+</div>
+
+---
+
+### 🧠 `neural_focus.py`
+
+```python
+class RyanKennedy:
+    role     = "Computer Science Student @ UEPB"
+    focus    = ["Artificial Intelligence", "LLMs", "AI Agents"]
+    exploring = ["RAG pipelines", "Voice assistants", "Automation bots"]
+    building = ["AI-powered apps", "SaaS products", "Personal assistant (Jarvis)"]
+
+    def mission(self):
+        return "Turn ideas into intelligent systems that actually ship."
+```
+
+---
+
+### ⚡ Tech Stack
+
+<div align="center">
+
+**AI & Backend**
+
+<img src="https://skillicons.dev/icons?i=python,nodejs,express&theme=dark" />
+
+**Data**
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" />
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind&theme=dark" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode&theme=dark" />
+
+</div>
+
+---
+
+### 🚀 Featured Project
+
+<div align="center">
+
+<a href="https://github.com/ryankennedydev/jarvis-ai">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ryankennedydev&repo=jarvis-ai&theme=tokyonight&hide_border=true&bg_color=070B14&title_color=22D3EE&icon_color=A855F7&text_color=CBD5E1" />
 </a>
 
 </div>
 
-<br/>
+> 🤖 **Jarvis** — assistente pessoal com IA rodando no desktop. Meu laboratório de LLMs, comandos de voz e automação.
+
+---
+
+### 📊 Neural Activity
 
 <div align="center">
 
-### Neural Profile
+<img src="https://github-readme-stats.vercel.app/api?username=ryankennedydev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=070B14&title_color=22D3EE&icon_color=A855F7&text_color=CBD5E1&rank_icon=github" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ryankennedydev&layout=compact&theme=tokyonight&hide_border=true&bg_color=070B14&title_color=22D3EE&text_color=CBD5E1" height="165"/>
 
-<sub>`BUILDING` • `LEARNING` • `EVOLVING`</sub>
+<img src="https://streak-stats.demolab.com?user=ryankennedydev&theme=tokyonight&hide_border=true&background=070B14&ring=A855F7&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=CBD5E1&dates=64748B" width="80%"/>
 
-<br/>
-
-<table>
-<tr>
-<td width="50%" align="center" valign="top">
-<img src="./ryan-neural-portrait.svg" width="100%" alt="Retrato neural: silhueta feita de neurônios conectados com linha de escaneamento"/>
-</td>
-<td width="50%" align="center" valign="top">
-<img src="./info-card.svg" width="100%" alt="Terminal com identidade, stack, links e status de Ryan Kennedy"/>
-</td>
-</tr>
-</table>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ryankennedydev&bg_color=070B14&color=22D3EE&line=A855F7&point=FFFFFF&area=true&area_color=22D3EE&hide_border=true" width="100%"/>
 
 </div>
 
-<br/>
+---
 
 <div align="center">
 
-### Tech Stack
+```
+> model.status  →  "online"
+> next_epoch    →  "loading..."
+```
 
-<sub>`FRONTEND` &nbsp;•&nbsp; `BACKEND` &nbsp;•&nbsp; `DATA` &nbsp;•&nbsp; `TOOLS`</sub>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/React-0d1626?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" height="28"/>
-<img src="https://img.shields.io/badge/JavaScript-0d1626?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" height="28"/>
-<img src="https://img.shields.io/badge/HTML5-0d1626?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" height="28"/>
-<img src="https://img.shields.io/badge/CSS3-0d1626?style=for-the-badge&logo=css3&logoColor=33A9DC" alt="CSS3" height="28"/>
-<br/>
-<img src="https://img.shields.io/badge/Node.js-0d1626?style=for-the-badge&logo=node.js&logoColor=5FA04E" alt="Node.js" height="28"/>
-<img src="https://img.shields.io/badge/Python-0d1626?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" height="28"/>
-<br/>
-<img src="https://img.shields.io/badge/MongoDB-0d1626?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" height="28"/>
-<img src="https://img.shields.io/badge/SQL-0d1626?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="SQL" height="28"/>
-<img src="https://img.shields.io/badge/Git-0d1626?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" height="28"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-### Currently Exploring
-
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-0d1626?style=for-the-badge&logoColor=00E5FF&labelColor=00E5FF&label=%20" alt="Artificial Intelligence" height="28"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<sub>`$ status: always building and shipping` &nbsp;•&nbsp; built with ☕ and curiosity</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,100:A855F7&height=110&section=footer" width="100%"/>
 
 </div>
